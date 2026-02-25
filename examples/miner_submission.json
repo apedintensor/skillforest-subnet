@@ -1,0 +1,6 @@
+{
+  "miner": "example-hotkey",
+  "submission_type": "docker-image",
+  "image": "ghcr.io/example/skillforest-miner:latest",
+  "track": "primary_skill_eval"
+}

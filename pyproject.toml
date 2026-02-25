@@ -1,0 +1,25 @@
+[project]
+name = "skillforest-subnet"
+version = "0.1.0"
+description = "Bittensor subnet runtime for agent-skill benchmarking"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "bittensor>=8.0.0",
+  "bittensor-wallet>=2.0.0",
+  "click>=8.1.0",
+  "pydantic>=2.6.0",
+  "python-dotenv>=1.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.6.0",
+]
+
+[tool.ruff]
+line-length = 120
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

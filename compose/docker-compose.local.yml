@@ -1,0 +1,15 @@
+services:
+  validator:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    env_file:
+      - ../.env
+    command: ["python", "validator.py"]
+  miner:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    env_file:
+      - ../.env
+    command: ["python", "miner.py"]
